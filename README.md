@@ -87,7 +87,7 @@ Currently learning, building, and figuring things out as I go.
 
 <p align="center"><b>Contribution Streak</b></p>
 
-<img src="https://streak-stats.demolab.com/?user=RadeshL&theme=highcontrast&hide_border=true"/>
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=RadeshL&theme=dark)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
 </td>
 <td>
